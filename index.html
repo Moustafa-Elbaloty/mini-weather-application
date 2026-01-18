@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <!-- style -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- remix icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <main class="main__container">
+        <!-- SEARCH HEADER -->
+        <header class="inpute_container">
+            <input type="text" class="city_input" placeholder="Enter city name" />
+            <button class="search_btn"><i class="ri-search-ai-2-line"></i></button>
+        </header>
+        <!--   WEATHER INFO SECTION -->
+        <section class="weather__info" style="display: none;">
+            <div class="location-data-container">
+                <div class="location">
+                    <i class="ri-map-pin-line"></i>
+                    <h4 class="country">qena</h4>
+                </div>
+                <h5 class="currnt_data">wed , 07 agu</h5>
+            </div>
+
+            <div class="summery_container">
+                <img src="/assets/weather/clouds.svg" alt="" class="summery_img" />
+                <div class="summer_info">
+                    <h1 class="temp_deg">29 <i class="ri-celsius-line"></i></h1>
+                    <h3 class="condition">clouds</h3>
+                </div>
+            </div>
+
+            <div class="weather_condition_container">
+                <div class="condition_item">
+                    <i class="ri-drop-line"></i>
+                    <div class="condition_info">
+                        <h5 class="Humidity_title">Humidity</h5>
+                        <h4 class="Humidity_value">80%</h4>
+                    </div>
+                </div>
+                <div class="condition_item">
+                    <i class="ri-windy-line"></i>
+                    <div class="condition_info">
+                        <h5 class="wind_speed_title">wind speed</h5>
+                        <h4 class="wind_speed_value">2 M/S</h4>
+                    </div>
+                </div>
+            </div>
+            <!-- FORECAST -->
+            <div class="forecast_items_container">
+                <!-- <div class="forecast_item">
+                    <h5 class="forecast_item_data">
+                        05 aug
+                    </h5>
+                    <img src="assets/weather/thunderstorm.svg" alt="" class="forecast_img">
+                    <h4 class="temp_deg">29 <i class="ri-celsius-line"></i></h4>
+                </div> -->
+            </div>
+        </section>
+
+        <!--  SEARCH MESSAGE -->
+        <section class="search__city section_mesg">
+            <img src="assets/message/search-city.png" class="mesg_img" alt="">
+            <div>
+                <h1>search City</h1>
+                <h4 class="find">
+                    find weather of diffrent citys
+                </h4>
+            </div>
+        </section>
+        <!-- NOT FOUND MESSAGE -->
+        <section class="not_found section_mesg" style="display: none;">
+            <img src="assets/message/not-found.png" alt="">
+            <div>
+                <h1>search City</h1>
+                <h4 class="find">
+                    find weather of diffrent citys
+                </h4>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
